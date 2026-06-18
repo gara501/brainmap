@@ -1,0 +1,80 @@
+@font-face {
+  font-family: 'Enchant';
+  src:
+    url('./assets/fonts/Enchant.otf') format('opentype'),
+    url('./assets/fonts/Enchant.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Revopad';
+  src:
+    url('./assets/fonts/RevopadRegular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Rohesta';
+  src:
+    url('./assets/fonts/Rohesta.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+  scroll-padding-top: 0;
+  background: #040404;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+  background: #040404;
+  color: #f2efe7;
+  font-family: 'Rohesta', Avenir Next, Gill Sans, Segoe UI, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Rohesta', Avenir Next, Gill Sans, Segoe UI, sans-serif;
+}
+
+p {
+  font-family: 'Rohesta', Avenir Next, Gill Sans, Segoe UI, sans-serif;
+  letter-spacing: 1px;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
